@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+        }
+
+        .container {
+            width: 400px;
+            margin: 60px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 12px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Registration</h2>
+
+    <form>
+        <label>Student Name</label>
+        <input type="text" placeholder="Enter name">
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Course</label>
+        <select>
+            <option>Select course</option>
+            <option>Java</option>
+            <option>Python</option>
+            <option>Web Development</option>
+            <option>Data Science</option>
+        </select>
+
+        <label>Age</label>
+        <input type="number" placeholder="Enter age">
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+</body>
+</html>
